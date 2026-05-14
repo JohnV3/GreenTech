@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="GreenTech Solutions Blog — articles, guides, and tips on sustainability, eco-friendly technology, carbon reduction, and green business practices." />
+  <title>Blog &amp; Resources — GreenTech Solutions</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>" />
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header role="banner">
+    <nav class="navbar" aria-label="Main navigation">
+      <div class="container navbar__inner">
+        <a href="index.html" class="navbar__logo" aria-label="GreenTech Solutions home">
+          <img src="images/greentech.jpg" alt="" class="navbar__logo-img" aria-hidden="true">
+          <span class="navbar__logo-text">GreenTech</span>
+        </a>
+        <div class="navbar__nav" role="list">
+          <a href="index.html"  class="navbar__link" role="listitem">Home</a>
+          <a href="about.html"    class="navbar__link" role="listitem">About</a>
+          <a href="products.html" class="navbar__link" role="listitem">Products</a>
+          <a href="blog.html"     class="navbar__link active" role="listitem">Resources</a>
+          <a href="contact.html"  class="navbar__link" role="listitem">Contact</a>
+        </div>
+        <a href="contact.html" class="btn btn-primary navbar__cta">Get Started</a>
+        <button class="navbar__hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+    <nav class="navbar__mobile" id="mobile-nav" aria-label="Mobile navigation">
+      <a href="index.html"  class="navbar__link">Home</a>
+      <a href="about.html"    class="navbar__link">About</a>
+      <a href="products.html" class="navbar__link">Products</a>
+      <a href="blog.html"     class="navbar__link">Resources</a>
+      <a href="contact.html"  class="navbar__link">Contact</a>
+      <a href="contact.html"  class="btn btn-primary" style="margin-top:1rem">Get Started</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section class="page-banner" aria-label="Blog page header">
+      <div class="container page-banner__content">
+        <span class="section-label" style="background:rgba(82,183,136,.2);color:var(--green-light)">Blog &amp; Resources</span>
+        <h1>Ideas for a<br>greener business world</h1>
+        <p>Guides, case studies, policy explainers, and practical tips from our team of sustainability experts.</p>
+      </div>
+    </section>
+
+    <!-- ── Filter & Blog grid ─────────────────────── -->
+    <section class="section section--alt" aria-labelledby="articles-heading">
+      <div class="container">
+        <h2 id="articles-heading" class="visually-hidden">All articles</h2>
+
+        <div class="filter-bar" role="group" aria-label="Filter articles by category">
+          <button class="filter-btn active" data-filter="all"        aria-pressed="true">All</button>
+          <button class="filter-btn" data-filter="energy"            aria-pressed="false">⚡ Energy</button>
+          <button class="filter-btn" data-filter="recycling"         aria-pressed="false">♻️ Waste</button>
+          <button class="filter-btn" data-filter="carbon"            aria-pressed="false">📊 Carbon</button>
+          <button class="filter-btn" data-filter="policy"            aria-pressed="false">📋 Policy</button>
+          <button class="filter-btn" data-filter="tips"              aria-pressed="false">💡 Tips</button>
+        </div>
+
+        <div class="grid-3" role="list" aria-live="polite" aria-label="Articles">
+
+          <article class="blog-card reveal" data-category="energy" role="listitem">
+            <div class="blog-card__image" role="img" aria-label="Energy monitoring illustration">
+              ⚡
+              <img src="https://images.unsplash.com/photo-1747224317387-ee2e7eaa865d?w=600&q=80" alt="Smart energy monitor device" loading="lazy">
+              <span class="blog-card__category">Energy</span>
+            </div>
+            <div class="blog-card__body">
+              <div class="blog-card__meta">
+                <span>Jan 22, 2025</span>
+                <span>8 min read</span>
+              </div>
+              <h3>10 Energy Efficiency Upgrades That Pay for Themselves in 12 Months</h3>
+              <p>From smart thermostats to voltage optimisation, these proven measures deliver rapid ROI and cut Scope 2 emissions fast.</p>
+              <a href="https://www.energystar.gov/buildings" class="blog-card__read-more" aria-label="Read: 10 Energy Efficiency Upgrades" target="_blank" rel="noopener noreferrer">Read more →</a>
+            </div>
+          </article>
+
+          <article class="blog-card reveal" data-category="carbon" role="listitem">
+            <div class="blog-card__image" role="img" aria-label="Carbon accounting illustration">
+              📊
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80" alt="Carbon emissions analytics dashboard on a laptop" loading="lazy">
+              <span class="blog-card__category">Carbon</span>
+            </div>
+            <div class="blog-card__body">
+              <div class="blog-card__meta">
+                <span>Feb 5, 2025</span>
+                <span>10 min read</span>
+              </div>
+              <h3>Scope 3 Emissions Explained: A Plain-English Guide for Business Leaders</h3>
+              <p>Scope 3 accounts for 70% of most companies' footprint, yet remains the least measured. Here's how to tackle it without an army of consultants.</p>
+              <a href="https://ghgprotocol.org/" class="blog-card__read-more" aria-label="Read: Scope 3 Emissions Explained" target="_blank" rel="noopener noreferrer">Read more →</a>
+            </div>
+          </article>
+
+          <article class="blog-card reveal" data-category="recycling" role="listitem">
+            <div class="blog-card__image" role="img" aria-label="Recycling illustration">
+              ♻️
+              <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=600&q=80" alt="Color-coded recycling bins for waste sorting" loading="lazy">
+              <span class="blog-card__category">Waste</span>
+            </div>
+            <div class="blog-card__body">
+              <div class="blog-card__meta">
+                <span>Feb 19, 2025</span>
+                <span>6 min read</span>
+              </div>
+              <h3>How to Cut Office Waste Contamination by 60% in 90 Days</h3>
+              <p>Contamination is the silent killer of recycling programmes. A structured engagement plan and smart technology can fix it faster than you think.</p>
+              <a href="https://www.epa.gov/recycle" class="blog-card__read-more" aria-label="Read: Cut Office Waste Contamination" target="_blank" rel="noopener noreferrer">Read more →</a>
+            </div>
+          </article>
+
+          <article class="blog-card reveal" data-category="policy" role="listitem">
+            <div class="blog-card__image" role="img" aria-label="Policy illustration">
+              📋
+              <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&q=80" alt="Policy and regulation documents on a desk" loading="lazy">
+              <span class="blog-card__category">Policy</span>
+            </div>
+            <div class="blog-card__body">
+              <div class="blog-card__meta">
+                <span>Mar 3, 2025</span>
+                <span>14 min read</span>
+              </div>
+              <h3>EU CSRD: What Every Mid-Size Business Needs to Know Before 2026</h3>
+              <p>The Corporate Sustainability Reporting Directive is expanding rapidly. We decode the requirements and explain exactly what data you need to collect — starting now.</p>
+              <a href="https://finance.ec.europa.eu/capital-markets-union-and-financial-markets/company-reporting-and-auditing/company-reporting/corporate-sustainability-reporting_en" class="blog-card__read-more" aria-label="Read: EU CSRD Guide" target="_blank" rel="noopener noreferrer">Read more →</a>
+            </div>
+          </article>
+
+          <article class="blog-card reveal" data-category="tips" role="listitem">
+            <div class="blog-card__image" role="img" aria-label="Green office tips illustration">
+              💡
+              <img src="https://images.unsplash.com/photo-1497215641119-bbe6d71ebaae?w=600&q=80" alt="Green plant-filled sustainable office space" loading="lazy">
+              <span class="blog-card__category">Tips</span>
+            </div>
+            <div class="blog-card__body">
+              <div class="blog-card__meta">
+                <span>Mar 28, 2025</span>
+                <span>5 min read</span>
+              </div>
+              <h3>25 Small Sustainability Habits That Add Up to Big Impact</h3>
+              <p>Individual actions matter. This checklisted guide gives your team 25 practical, no-cost habits that collectively reduce your footprint meaningfully.</p>
+              <a href="https://www.un.org/en/actnow" class="blog-card__read-more" aria-label="Read: 25 Sustainability Habits" target="_blank" rel="noopener noreferrer">Read more →</a>
+            </div>
+          </article>
+
+          <article class="blog-card reveal" data-category="energy" role="listitem">
+            <div class="blog-card__image" role="img" aria-label="Solar energy illustration">
+              ☀️
+              <img src="https://images.unsplash.com/photo-1658298775754-5839ffd434cc?w=600&q=80" alt="Solar panels on a rooftop" loading="lazy">
+              <span class="blog-card__category">Energy</span>
+            </div>
+            <div class="blog-card__body">
+              <div class="blog-card__meta">
+                <span>Apr 10, 2025</span>
+                <span>9 min read</span>
+              </div>
+              <h3>Is On-Site Solar Right for Your Business? A 7-Point Evaluation Framework</h3>
+              <p>Roof space, grid tariffs, capex appetite, and planning rules all factor in. This framework helps you decide in an afternoon, not six months.</p>
+              <a href="https://www.energy.gov/eere/solar" class="blog-card__read-more" aria-label="Read: On-Site Solar Evaluation" target="_blank" rel="noopener noreferrer">Read more →</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter-strip" aria-labelledby="blog-nl-heading">
+      <div class="container newsletter-inner">
+        <div class="newsletter-text">
+          <h2 id="blog-nl-heading">New articles every week</h2>
+          <p>Join 14,000+ sustainability professionals who read our newsletter.</p>
+        </div>
+        <form class="newsletter-form" aria-label="Newsletter signup" novalidate>
+          <label for="nl-email-b" class="visually-hidden">Email address</label>
+          <input class="newsletter-input" id="nl-email-b" type="email" placeholder="your@email.com" required aria-required="true" />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="navbar__logo" aria-label="GreenTech Solutions">
+            <img src="images/greentech.jpg" alt="" class="navbar__logo-img" aria-hidden="true">
+            <span class="navbar__logo-text">GreenTech</span>
+          </a>
+          <p>Helping businesses build a sustainable future through innovative technology and expert guidance.</p>
+          <div class="footer__socials" role="list">
+            <a href="#" class="footer__social" role="listitem" aria-label="LinkedIn">in</a>
+            <a href="#" class="footer__social" role="listitem" aria-label="Twitter">𝕏</a>
+            <a href="#" class="footer__social" role="listitem" aria-label="Instagram">◻</a>
+          </div>
+        </div>
+        <nav class="footer__col" aria-label="Company"><h5>Company</h5><ul class="footer__links"><li><a href="about.html">About Us</a></li><li><a href="about.html#team">Team</a></li><li><a href="blog.html">Blog</a></li></ul></nav>
+        <nav class="footer__col" aria-label="Products"><h5>Products</h5><ul class="footer__links"><li><a href="products.html">All Products</a></li><li><a href="products.html#energy">Energy</a></li><li><a href="products.html#software">Software</a></li></ul></nav>
+        <nav class="footer__col" aria-label="Support"><h5>Support</h5><ul class="footer__links"><li><a href="contact.html">Contact</a></li><li><a href="#">Privacy Policy</a></li><li><a href="#">Accessibility</a></li></ul></nav>
+      </div>
+      <div class="footer__bottom"><span>© 2025 GreenTech Solutions.</span><span>Made with 🌿 for the planet</span></div>
+    </div>
+  </footer>
+
+  <div class="a11y-bar" role="group" aria-label="Accessibility options">
+    <button id="a11y-contrast" class="a11y-btn" aria-pressed="false" aria-label="Toggle high contrast mode" title="High contrast">⊙</button>
+    <button id="a11y-font"     class="a11y-btn" aria-pressed="false" aria-label="Increase font size"        title="Larger text">A+</button>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

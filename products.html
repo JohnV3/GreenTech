@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Browse GreenTech Solutions' full catalog — energy-efficient devices, smart recycling systems, carbon tracking software, and consulting services." />
+  <title>Products &amp; Services — GreenTech Solutions</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>" />
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header role="banner">
+    <nav class="navbar" aria-label="Main navigation">
+      <div class="container navbar__inner">
+        <a href="index.html" class="navbar__logo" aria-label="GreenTech Solutions home">
+          <img src="images/greentech.jpg" alt="" class="navbar__logo-img" aria-hidden="true">
+          <span class="navbar__logo-text">GreenTech</span>
+        </a>
+        <div class="navbar__nav" role="list">
+          <a href="index.html"  class="navbar__link" role="listitem">Home</a>
+          <a href="about.html"    class="navbar__link" role="listitem">About</a>
+          <a href="products.html" class="navbar__link active" role="listitem">Products</a>
+          <a href="blog.html"     class="navbar__link" role="listitem">Resources</a>
+          <a href="contact.html"  class="navbar__link" role="listitem">Contact</a>
+        </div>
+        <a href="contact.html" class="btn btn-primary navbar__cta">Get Started</a>
+        <button class="navbar__hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+    <nav class="navbar__mobile" id="mobile-nav" aria-label="Mobile navigation">
+      <a href="index.html"  class="navbar__link">Home</a>
+      <a href="about.html"    class="navbar__link">About</a>
+      <a href="products.html" class="navbar__link">Products</a>
+      <a href="blog.html"     class="navbar__link">Resources</a>
+      <a href="contact.html"  class="navbar__link">Contact</a>
+      <a href="contact.html"  class="btn btn-primary" style="margin-top:1rem">Get Started</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section class="page-banner" aria-label="Products page header">
+      <div class="container page-banner__content">
+        <span class="section-label" style="background:rgba(82,183,136,.2);color:var(--green-light)">Products &amp; Services</span>
+        <h1>Everything you need<br>for a greener business</h1>
+        <p>Hardware, software, and expertise — choose the solutions that fit your sustainability goals and budget.</p>
+      </div>
+    </section>
+
+    <!-- ── Catalog ────────────────────────────────── -->
+    <section class="section" id="catalog" aria-labelledby="catalog-heading">
+      <div class="container">
+        <h2 id="catalog-heading" class="visually-hidden">Product catalog</h2>
+
+        <!-- Filter + Search bar -->
+        <div class="filter-bar" role="group" aria-label="Filter products">
+          <button class="filter-btn active" data-filter="all"        aria-pressed="true">All</button>
+          <button class="filter-btn" data-filter="energy"            aria-pressed="false">⚡ Energy</button>
+          <button class="filter-btn" data-filter="recycling"         aria-pressed="false">♻️ Recycling</button>
+          <button class="filter-btn" data-filter="software"          aria-pressed="false">📊 Software</button>
+          <button class="filter-btn" data-filter="consulting"        aria-pressed="false">🌱 Consulting</button>
+          <label for="product-search" class="visually-hidden">Search products</label>
+          <input  class="search-input" id="product-search" type="search" placeholder="🔍  Search products…" aria-label="Search products" />
+        </div>
+
+        <!-- Product grid -->
+        <div class="grid-3" id="products-grid" role="list" aria-live="polite" aria-label="Products list">
+
+          <!-- ── Energy ─── -->
+          <article class="product-card reveal" data-category="energy" role="listitem" id="energy">
+            <div class="product-card__image" aria-label="EcoSmart Hub device">
+              ⚡
+              <img src="https://images.unsplash.com/photo-1747224317387-ee2e7eaa865d?w=600&q=80" alt="Smart energy monitor device" loading="lazy">
+              <span class="product-card__badge">Bestseller</span>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__category">Energy Management</span>
+              <h3>EcoSmart Hub</h3>
+              <p>Whole-building energy monitor with AI scheduling. Connects to 200+ BMS and smart meter standards. Average 38% energy reduction in year one.</p>
+              <ul style="font-size:.82rem;color:var(--ink-soft);margin-top:.5rem;display:flex;flex-direction:column;gap:.25rem">
+                <li>✓ Real-time consumption dashboard</li>
+                <li>✓ Automated demand-side management</li>
+                <li>✓ ISO 50001 reporting export</li>
+              </ul>
+            </div>
+            <div class="product-card__footer">
+              <span class="product-card__price">$299<small>/mo</small></span>
+              <a href="contact.html?product=ecosmart-hub" class="btn btn-primary">Request demo</a>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="energy" role="listitem">
+            <div class="product-card__image" aria-label="SolarSync panel controller">
+              ☀️
+              <img src="https://images.unsplash.com/photo-1658298775754-5839ffd434cc?w=600&q=80" alt="Solar panels installed on a rooftop" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__category">Energy Management</span>
+              <h3>SolarSync Controller</h3>
+              <p>Intelligent solar array management with battery storage optimisation, grid export controls, and predictive weather-based scheduling.</p>
+              <ul style="font-size:.82rem;color:var(--ink-soft);margin-top:.5rem;display:flex;flex-direction:column;gap:.25rem">
+                <li>✓ Compatible with all major inverters</li>
+                <li>✓ MPPT optimisation</li>
+                <li>✓ ROI calculator included</li>
+              </ul>
+            </div>
+            <div class="product-card__footer">
+              <span class="product-card__price">$449</span>
+              <a href="contact.html?product=solarsync" class="btn btn-primary">Request demo</a>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="energy" role="listitem">
+            <div class="product-card__image" aria-label="LightLogic smart lighting system">
+              💡
+              <img src="https://images.unsplash.com/photo-1606857521015-7f9fcf423740?w=600&q=80" alt="Modern office with smart LED lighting" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__category">Energy Management</span>
+              <h3>LightLogic System</h3>
+              <p>Occupancy-aware LED lighting with daylight harvesting and circadian rhythm tuning. Reduces lighting energy by up to 70%.</p>
+              <ul style="font-size:.82rem;color:var(--ink-soft);margin-top:.5rem;display:flex;flex-direction:column;gap:.25rem">
+                <li>✓ Wireless mesh installation</li>
+                <li>✓ Zone &amp; scene scheduling</li>
+                <li>✓ EnergyStar certified</li>
+              </ul>
+            </div>
+            <div class="product-card__footer">
+              <span class="product-card__price">$199/mo</span>
+              <a href="contact.html?product=lightlogic" class="btn btn-primary">Request demo</a>
+            </div>
+          </article>
+
+          <!-- ── Recycling ─── -->
+          <article class="product-card reveal" data-category="recycling" role="listitem" id="recycling">
+            <div class="product-card__image" aria-label="RecycleIQ Station">
+              ♻️
+              <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=600&q=80" alt="Color-coded recycling bins for sorted waste" loading="lazy">
+              <span class="product-card__badge">CES Award</span>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__category">Waste Management</span>
+              <h3>RecycleIQ Station</h3>
+              <p>AI-powered smart bin with visual sorting prompts, contamination detection via camera, and monthly diversion reports for compliance and B Corp reporting.</p>
+              <ul style="font-size:.82rem;color:var(--ink-soft);margin-top:.5rem;display:flex;flex-direction:column;gap:.25rem">
+                <li>✓ 6-stream waste separation</li>
+                <li>✓ Cloud diversion dashboard</li>
+                <li>✓ LEED &amp; BREEAM data exports</li>
+              </ul>
+            </div>
+            <div class="product-card__footer">
+              <span class="product-card__price">$499</span>
+              <a href="contact.html?product=recycleiq" class="btn btn-primary">Request demo</a>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="recycling" role="listitem">
+            <div class="product-card__image" aria-label="WasteWatch sensor network">
+              📡
+              <img src="https://images.unsplash.com/photo-1758707844957-559cc02df8ef?w=600&q=80" alt="Waste bins for collection" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__category">Waste Management</span>
+              <h3>WasteWatch Sensor Network</h3>
+              <p>IoT fill-level sensors for dumpsters and compactors. Optimise collection routes, reduce pickups by 40%, and eliminate overflow incidents.</p>
+              <ul style="font-size:.82rem;color:var(--ink-soft);margin-top:.5rem;display:flex;flex-direction:column;gap:.25rem">
+                <li>✓ 5-year battery life</li>
+                <li>✓ GPS asset tracking</li>
+                <li>✓ Hauler API integration</li>
+              </ul>
+            </div>
+            <div class="product-card__footer">
+              <span class="product-card__price">$79/sensor</span>
+              <a href="contact.html?product=wastewatch" class="btn btn-primary">Request demo</a>
+            </div>
+          </article>
+
+          <!-- ── Software ─── -->
+          <article class="product-card reveal" data-category="software" role="listitem" id="software">
+            <div class="product-card__image" aria-label="CarbonTrace Pro dashboard">
+              📊
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80" alt="Analytics dashboard on a laptop screen" loading="lazy">
+              <span class="product-card__badge">Most Popular</span>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__category">Software</span>
+              <h3>CarbonTrace Pro</h3>
+              <p>Enterprise carbon accounting: automated data ingestion from 300+ sources, scenario modelling, TCFD-aligned board reports, and CDP/GRI export.</p>
+              <ul style="font-size:.82rem;color:var(--ink-soft);margin-top:.5rem;display:flex;flex-direction:column;gap:.25rem">
+                <li>✓ Scope 1, 2 &amp; 3 coverage</li>
+                <li>✓ SBTi pathway modelling</li>
+                <li>✓ Third-party verified data</li>
+              </ul>
+            </div>
+            <div class="product-card__footer">
+              <span class="product-card__price">$149/mo</span>
+              <a href="contact.html?product=carbontrace" class="btn btn-primary">Free trial</a>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="software" role="listitem">
+            <div class="product-card__image" aria-label="GreenScore employee app">
+              📱
+              <img src="https://images.unsplash.com/photo-1519069060891-f8c50519bf39?w=600&q=80" alt="Person holding a smartphone" loading="lazy">
+              <span class="product-card__badge">New</span>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__category">Software</span>
+              <h3>GreenScore Employee App</h3>
+              <p>Gamified sustainability challenges, personalised impact scores, and team leaderboards that make every employee part of your net-zero journey.</p>
+              <ul style="font-size:.82rem;color:var(--ink-soft);margin-top:.5rem;display:flex;flex-direction:column;gap:.25rem">
+                <li>✓ iOS &amp; Android</li>
+                <li>✓ SSO &amp; HRIS integration</li>
+                <li>✓ Manager analytics dashboard</li>
+              </ul>
+            </div>
+            <div class="product-card__footer">
+              <span class="product-card__price">$6/user/mo</span>
+              <a href="contact.html?product=greenscore" class="btn btn-primary">Free trial</a>
+            </div>
+          </article>
+
+          <!-- ── Consulting ─── -->
+          <article class="product-card reveal" data-category="consulting" role="listitem">
+            <div class="product-card__image" aria-label="Sustainability audit service">
+              🌱
+              <img src="https://images.unsplash.com/photo-1758873269276-9518d0cb4a0b?w=600&q=80" alt="Business team collaborating in a meeting" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__category">Consulting</span>
+              <h3>Net-Zero Roadmap Package</h3>
+              <p>A tailored six-month engagement: baseline carbon audit, target setting, technology selection, supplier engagement plan, and stakeholder communication toolkit.</p>
+              <ul style="font-size:.82rem;color:var(--ink-soft);margin-top:.5rem;display:flex;flex-direction:column;gap:.25rem">
+                <li>✓ Dedicated sustainability manager</li>
+                <li>✓ SBTI-aligned target setting</li>
+                <li>✓ Board presentation included</li>
+              </ul>
+            </div>
+            <div class="product-card__footer">
+              <span class="product-card__price">From $8k</span>
+              <a href="contact.html?product=roadmap" class="btn btn-primary">Get a quote</a>
+            </div>
+          </article>
+
+          <article class="product-card reveal" data-category="consulting" role="listitem">
+            <div class="product-card__image" aria-label="Supply chain sustainability service">
+              🔗
+              <img src="https://images.unsplash.com/photo-1573552991725-c7b115591d04?w=600&q=80" alt="Warehouse and supply chain logistics" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__category">Consulting</span>
+              <h3>Supply Chain Audit</h3>
+              <p>End-to-end supplier assessment using our proprietary SupplierScore™ platform. Identify hotspots, engage vendors, and verify Scope 3 emissions.</p>
+              <ul style="font-size:.82rem;color:var(--ink-soft);margin-top:.5rem;display:flex;flex-direction:column;gap:.25rem">
+                <li>✓ Up to 50 suppliers assessed</li>
+                <li>✓ Blockchain-verified credentials</li>
+                <li>✓ Remediation action plan</li>
+              </ul>
+            </div>
+            <div class="product-card__footer">
+              <span class="product-card__price">From $5k</span>
+              <a href="contact.html?product=supply-chain" class="btn btn-primary">Get a quote</a>
+            </div>
+          </article>
+
+        </div>
+        <!-- No results message -->
+        <p id="no-results" style="display:none;text-align:center;color:var(--ink-muted);padding:3rem 0" role="status" aria-live="polite">
+          No products match your search. <button onclick="document.querySelector('.search-input').value='';document.querySelector('.filter-btn[data-filter=all]').click()" style="color:var(--green-mid);text-decoration:underline;cursor:pointer;background:none;border:none;font-size:inherit">Clear filters</button>
+        </p>
+      </div>
+    </section>
+
+
+
+    <!-- Newsletter -->
+    <section class="newsletter-strip" aria-labelledby="products-nl-heading">
+      <div class="container newsletter-inner">
+        <div class="newsletter-text">
+          <h2 id="products-nl-heading">New products launching soon</h2>
+          <p>Subscribe to be first to hear about our upcoming AquaTrack water management system.</p>
+        </div>
+        <form class="newsletter-form" aria-label="Newsletter signup" novalidate>
+          <label for="nl-email-p" class="visually-hidden">Email address</label>
+          <input class="newsletter-input" id="nl-email-p" type="email" placeholder="your@email.com" required aria-required="true" />
+          <button type="submit" class="btn btn-primary">Notify me</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="navbar__logo" aria-label="GreenTech Solutions">
+            <img src="images/greentech.jpg" alt="" class="navbar__logo-img" aria-hidden="true">
+            <span class="navbar__logo-text">GreenTech</span>
+          </a>
+          <p>Helping businesses build a sustainable future through innovative technology and expert guidance.</p>
+          <div class="footer__socials" role="list">
+            <a href="#" class="footer__social" role="listitem" aria-label="LinkedIn">in</a>
+            <a href="#" class="footer__social" role="listitem" aria-label="Twitter">𝕏</a>
+            <a href="#" class="footer__social" role="listitem" aria-label="Instagram">◻</a>
+          </div>
+        </div>
+        <nav class="footer__col" aria-label="Company links"><h5>Company</h5><ul class="footer__links"><li><a href="about.html">About Us</a></li><li><a href="about.html#team">Our Team</a></li><li><a href="blog.html">Blog</a></li></ul></nav>
+        <nav class="footer__col" aria-label="Product links"><h5>Products</h5><ul class="footer__links"><li><a href="products.html">All Products</a></li><li><a href="products.html#energy">Energy</a></li><li><a href="products.html#software">Software</a></li></ul></nav>
+        <nav class="footer__col" aria-label="Support links"><h5>Support</h5><ul class="footer__links"><li><a href="contact.html">Contact</a></li><li><a href="blog.html">Resources</a></li><li><a href="#">Accessibility</a></li></ul></nav>
+      </div>
+      <div class="footer__bottom"><span>© 2025 GreenTech Solutions.</span><span>Made with 🌿 for the planet</span></div>
+    </div>
+  </footer>
+
+  <div class="a11y-bar" role="group" aria-label="Accessibility options">
+    <button id="a11y-contrast" class="a11y-btn" aria-pressed="false" aria-label="Toggle high contrast mode" title="High contrast">⊙</button>
+    <button id="a11y-font"     class="a11y-btn" aria-pressed="false" aria-label="Increase font size"        title="Larger text">A+</button>
+  </div>
+
+  <script src="main.js"></script>
+  <script>
+    // Show no-results message when all cards hidden
+    const grid = document.getElementById('products-grid');
+    const noResults = document.getElementById('no-results');
+    const observer = new MutationObserver(() => {
+      const visible = grid.querySelectorAll('[data-category]:not([style*="none"])');
+      noResults.style.display = visible.length === 0 ? 'block' : 'none';
+    });
+    observer.observe(grid, { attributes: true, subtree: true, attributeFilter: ['style'] });
+  </script>
+</body>
+</html>
